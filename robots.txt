@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://delightful-treacle-017932.netlify.app/sitemap.xml
